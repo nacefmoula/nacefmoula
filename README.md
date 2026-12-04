@@ -127,22 +127,24 @@ career_goal: Cloud / DevOps / SRE Engineer
 
 ## 📊 GitHub Statistics
 
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=nacefmoula&show_icons=true&theme=tokyonight&hide=stars&count_private=true&border_radius=10" alt="GitHub Stats" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nacefmoula&layout=compact&langs_count=8&theme=tokyonight&border_radius=10" alt="Top Languages" />
-</p>
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=nacefmoula&show_icons=true&theme=tokyonight&hide=stars&count_private=true&border_radius=10" height="170" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nacefmoula&layout=compact&langs_count=8&theme=tokyonight&border_radius=10" height="170" alt="Top Languages" />
+</div>
 
-<p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com/?user=nacefmoula&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub Streak" />
-</p>
+<br/>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com/?user=nacefmoula&theme=tokyonight&hide_border=true" height="170" alt="GitHub Streak" />
+</div>
+
+<br/>
 
 ## 📈 Contribution Activity
 
-<p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=nacefmoula&bg_color=1a1b27&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true" alt="GitHub Activity Graph" />
-</p>
----
-
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=nacefmoula&bg_color=1a1b27&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true" width="95%" alt="GitHub Activity Graph" />
+</div>
 ## 🌍 Languages
 
 `English — B2` · `French — B2` · `Arabic — Native`
