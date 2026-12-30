@@ -1,12 +1,10 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" width="100%" alt="Nacef Moula. Cloud, DevOps and full-stack development. A transit map with six lines, one for each project below.">
-</picture>
+<a href="https://nacefmoula.github.io/"><img src="assets/header.jpg" width="100%" alt="Nacef Moula. I build software that keeps working when things go wrong. Behind the text, Tunis by night with its metro lines, drawn in 3D by Janus."></a>
 
-I am in my final year of software engineering at ESPRIT, Tunisia, and I am building [Janus](https://github.com/nacefmoula/janus) as my graduation project.
+Networks drop, people press twice, machines die. **[Try to break three of my projects](https://nacefmoula.github.io/)** on my site.
 
-**I am open to freelance work**, remotely, in English or French.<br>
-[Email me](mailto:nacefmoula@outlook.com) or [find me on LinkedIn](https://www.linkedin.com/in/nacef-moula-775041192/). More on [my site](https://nacefmoula.github.io/).
+Cloud, DevOps and full-stack development. I am in my final year of software engineering at ESPRIT, Tunisia, and I am building [Janus](https://github.com/nacefmoula/janus) as my graduation project.
+
+**I am open to freelance work**, remotely, in English or French: [email me](mailto:nacefmoula@outlook.com) or [find me on LinkedIn](https://www.linkedin.com/in/nacef-moula-775041192/).
 
 ## Projects
 
@@ -34,3 +32,5 @@ I am in my final year of software engineering at ESPRIT, Tunisia, and I am build
 - **Build a business application** end to end: API, website and mobile app.
 - **Automate your delivery**: tests, security checks and releases on every change.
 - **Set up your infrastructure**: servers described in code, containers, monitoring, and backups that have been restored for real.
+
+<sub>Map in the header © OpenStreetMap contributors. Ground: modified Copernicus Sentinel data 2026.</sub>
